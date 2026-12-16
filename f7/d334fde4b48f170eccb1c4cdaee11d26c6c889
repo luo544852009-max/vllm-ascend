@@ -1,0 +1,14 @@
+docs/source/tutorials/models/Qwen4-35B-A3B.md
+  h_6356d749fe2234 185,196,370,425,780
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "f7d334fde4b48f170eccb1c4cdaee11d26c6c889",
+  "prompts": {},
+  "humans": {
+    "h_6356d749fe2234": {
+      "author": "l30042088 <luojie103@h-partners.com>"
+    }
+  }
+}
