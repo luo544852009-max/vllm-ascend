@@ -1,0 +1,21 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_mapped_engram_lookup.py
+  s_94c363bb011748::t_8871a4516cfa61 11-13
+vllm_ascend/ops/triton/engram_lookup.py
+  s_94c363bb011748::t_a12e412931ad68 424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "c379a471fe8816f7c58743fa698733824997173f",
+  "prompts": {},
+  "sessions": {
+    "s_94c363bb011748": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29db4-b5ff-7fc3-82d7-a394d0989140",
+        "model": "codeagent/maas-qwen4-max-aliyun-codeagent"
+      },
+      "human_author": "l30042088 <luojie103@h-partners.com>"
+    }
+  }
+}
