@@ -1,0 +1,19 @@
+recipes/overlays/deepseek-ai/DeepSeek-V4-Flash.yaml
+  s_6b0c9506add061::t_3259e0269ea0e3 391-396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "7b07218a11f054d7b224413330c1688472671b61",
+  "prompts": {},
+  "sessions": {
+    "s_6b0c9506add061": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0b3-c0ea-75d1-9eae-f3a5520fbe9c",
+        "model": "codeagent/maas-qwen4-max-aliyun-codeagent"
+      },
+      "human_author": "l30042088 <luojie103@h-partners.com>"
+    }
+  }
+}
